@@ -31,3 +31,19 @@ code_name =first_three + last_letter
 print("First 3 letters of name:", first_three)
 print("Last letter of name:", last_letter)
 print("Secret Code Name:", code_name)
+
+reversed_gadget = gadget[::-1]
+print("Reversed Gadget Name:", reversed_gadget)
+
+badge_line_1 = "AGENT " + code_name.upper()
+badge_line_2 = "ID: " + agent_number_text + " | MISSIONS: " + mission_count_text
+badge_line_3 = "SPEED: " + speed_rating_text + " | ACTIVE: " + status_text
+badge_line_4 = "SECRET GADGET CODE: " + reversed_gadget.upper()
+
+print("")
+print("===== SECRET AGENT BADGE =====")
+print(badge_line_1)
+print(badge_line_2)
+print(badge_line_3)
+print(badge_line_4)
+print("===============================")
