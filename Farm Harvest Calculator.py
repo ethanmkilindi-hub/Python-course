@@ -26,3 +26,12 @@ last_year = 500
 print("Better than last year?  :", total > last_year)
 print("Same as last year?      :", total == last_year)
 print("At least as good?       :", total >= last_year)
+
+total += 30
+print("After bonus crop   :", total, "kg")
+
+total -= 15
+print("After seed reserve :", total, "kg")
+
+bags = total // 25
+print("Final bags packed  :", bags)
