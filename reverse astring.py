@@ -1,6 +1,9 @@
-n = int(input("Enter the value of n: "))
+string = input("Please enter your own String : ")
 
-print("numbers from {0} to {1} are: ".format(n,1))
-
-for i in range(n,0,-1):
-    print(i)
+string2 = ('')
+ 
+for i in string:
+    string2 = i + string2
+    
+print("\nThe Original String = ", string)
+print("The Reversed String = ", string2)
