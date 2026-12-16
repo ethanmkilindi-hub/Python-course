@@ -1,0 +1,42 @@
+print("This is a game of guessing a random number from 1 to 50 ")
+print("You have five guesses only")
+
+import random
+secret = random.randint(1,50)
+won = False
+max_attempts = 5
+attempts = 0
+while attempts <max_attempts and won == False:
+    guess = int(input("Enter your guess"))
+    attempts = attempts + 1 
+
+    if guess == secret:
+        print("CONGRATULATION YOU GUESSED CORRECTLY !")
+        won = True
+
+    else:
+        wrong = (secret - guess)
+
+        if wrong <= 2:
+            print("HOT! You are very close!")
+        elif wrong <= 5:
+            print("WARM! You are getting closer!")
+        elif wrong <= 10:
+            print("COLD! You are far away!")
+        else:
+            print("ICE COLD! You are very far away")
+
+        lives = max_attempts - attempts
+        print("Remaining lives ", lives)
+
+        print()
+
+        if won == True:
+            print("YOU WON THE GAME !")
+        
+
+
+        if lives == 0  :
+            print("THE GAME IS OVER 0 LIVES LEFT ", end=" ")
+            print("\nThe secret number was:", secret)
+            break
